@@ -1,14 +1,14 @@
 # Basic Information 
 title: Duri Andrea Janett
-position: PhD Student
+position: Postdoc
 affiliation:
-   University of Copenhagen
+   IT University of Copenhagen
 affiliation_link: https://barc.ku.dk/
-email: duja at-sign di dot ku dot dk
+email: durjan at-sign itu dot dk
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: proof complexity, evolutionary algorithms, university of copenhagen, miao group
+keywords: proof complexity, evolutionary algorithms, university of copenhagen, barc
 description: The personal homepage of Duri Andrea Janett.
 canonical: https://durijanett.github.io/
 
