@@ -4,8 +4,10 @@ layout: homepage
 
 ## About Me
 
-I am a third year PhD student at the University of Copenhagen, advised by [Jakob Nordström](https://jakobnordstrom.github.io/). I am a member of the [MIAO group](https://jakobnordstrom.github.io/miao-group/).  
-My interests are in computational complexity theory, and in particular proof complexity.  
+I am a Postdoc at the IT University of Copenhagen, hosted by [Nutan Limaye](https://nutanlimaye.github.io/). 
+I am a member of [BARC](https://barc.ku.dk/).   
+My interests are in computational complexity theory, and in particular propositional proof complexity. 
+I obtained my PhD from University of Copenhagen, where I was advised by [Jakob Nordström](https://jakobnordstrom.github.io/).
 Before coming to Copenhagen, I received a Bachelor's and Master's degree in mathematics from ETH Zürich, where I was advised by [Carola Doerr](https://www.lip6.fr/Carola.Doerr) and [Johannes Lengler](https://as.inf.ethz.ch/people/members/lenglerj/index.html).
 
 <!---
